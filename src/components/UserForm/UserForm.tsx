@@ -40,6 +40,7 @@ const UserForm: React.FC<Props> = ({addUser}) => {
       setForm({username: "", email: "", isActive: false, role: "User"});
       toast.success("User create successfully!");
     } else {
+
       toast.error("Please enter a valid Username,Email or Role");
     }
   }
